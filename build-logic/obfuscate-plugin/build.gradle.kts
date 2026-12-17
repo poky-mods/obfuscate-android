@@ -26,7 +26,7 @@ dependencies {
     implementation(project(":obfuscator-core"))
     compileOnly(gradleApi())
     // The API artifact is enough: we never depend on AGP implementation classes.
-    compileOnly("com.android.tools.build:gradle-api:8.7.3")
+    compileOnly("com.android.tools.build:gradle-api:8.6.1")
 
     testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
     testImplementation(gradleTestKit())

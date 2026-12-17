@@ -16,7 +16,7 @@ A reusable Gradle plugin that obfuscates selected Android application classes at
 
 - Gradle **8.7 or newer** and JDK 17.
 - Android SDK platform 35 + build-tools to produce an APK.
-- AGP 8.7.3 (declared in the root build).
+- AGP 8.6.1 (declared in the root build; compatible with Gradle 8.7+).
 
 A Gradle wrapper JAR is deliberately **not** committed: this environment has no Gradle installation and the task forbids installing one. On a machine with Gradle installed, run `gradle wrapper --gradle-version 8.7` to generate one. CI uses `gradle/actions/setup-gradle@v4` with Gradle 8.7 instead.
 
