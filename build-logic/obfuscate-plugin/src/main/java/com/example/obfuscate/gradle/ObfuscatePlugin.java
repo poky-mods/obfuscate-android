@@ -2,6 +2,7 @@ package com.example.obfuscate.gradle;
 
 import java.util.concurrent.atomic.AtomicBoolean;
 
+import org.gradle.api.Action;
 import org.gradle.api.Plugin;
 import org.gradle.api.Project;
 import org.gradle.api.provider.Property;
@@ -57,8 +58,10 @@ public final class ObfuscatePlugin implements Plugin<Project> {
         androidDetected.set(true);
         AndroidComponentsExtension components =
                 (AndroidComponentsExtension) project.getExtensions().getByType(AndroidComponentsExtension.class);
-        components.onVariants(components.selector().all(),
-                variant -> registerTransform(project, extension, (Variant) variant));
+        // The onVariants overload that takes an Action<Variant> is unambiguous
+        // when the callback is typed as Action<Variant>.
+        Action<Variant> callback = variant -> registerTransform(project, extension, variant);
+        components.onVariants(components.selector().all(), callback);
     }
 
     private static void registerTransform(Project project, ObfuscateExtension extension, Variant variant) {
@@ -80,7 +83,7 @@ public final class ObfuscatePlugin implements Plugin<Project> {
                 .forScope(ScopedArtifacts.Scope.PROJECT)
                 .use(task)
                 .toTransform(
-                        ScopedArtifact.CLASSES,
+                        ScopedArtifact.CLASSES.INSTANCE,
                         ObfuscateClassesTask::getInputJars,
                         ObfuscateClassesTask::getInputDirectories,
                         ObfuscateClassesTask::getOutputJar);
