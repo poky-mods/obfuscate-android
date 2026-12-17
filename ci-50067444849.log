@@ -1,0 +1,736 @@
+Android test app	Build APK and run JVM unit tests	﻿2026-12-17T13:46:42.2525316Z ##[group]Run gradle :test-app:assembleDebug :test-app:testDebugUnitTest --stacktrace --no-daemon
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2526269Z [36;1mgradle :test-app:assembleDebug :test-app:testDebugUnitTest --stacktrace --no-daemon[0m
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2558737Z shell: /usr/bin/bash -e {0}
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2559008Z env:
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2559335Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2559791Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2560179Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2560467Z   GRADLE_USER_HOME: /home/runner/.gradle
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2560753Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2561039Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2561442Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2561877Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2562245Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.2562515Z ##[endgroup]
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:42.8880305Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:43.6847620Z Daemon will be stopped at the end of the build 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.4862657Z > Task :build-logic:obfuscate-plugin:pluginDescriptors UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.4908619Z > Task :build-logic:obfuscator-core:compileJava UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.4937447Z > Task :build-logic:obfuscate-plugin:processResources UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.4943694Z > Task :build-logic:obfuscator-core:processResources NO-SOURCE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.4951417Z > Task :build-logic:obfuscator-core:classes UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.4952183Z > Task :build-logic:obfuscator-core:jar UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.5855843Z > Task :build-logic:obfuscate-plugin:compileJava UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.5863300Z > Task :build-logic:obfuscate-plugin:classes UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:47.5864566Z > Task :build-logic:obfuscate-plugin:jar UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:48.9844424Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:48.9888803Z > Configure project :test-app
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:48.9918488Z obfuscate: registered transform for variant debug
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:48.9944828Z obfuscate: registered transform for variant release
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.8844235Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.8848135Z > Task :test-app:preBuild UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.8850516Z > Task :test-app:preDebugBuild UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.8851070Z > Task :test-app:mergeDebugNativeDebugMetadata NO-SOURCE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.9847065Z > Task :test-app:javaPreCompileDebug FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.9847673Z > Task :test-app:generateDebugResValues FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.9848403Z > Task :test-app:checkDebugAarMetadata
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:49.9848865Z > Task :test-app:mapDebugSourceSetPaths
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.0846199Z > Task :test-app:generateDebugResources FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.0846945Z > Task :test-app:mergeDebugResources FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.0868692Z > Task :test-app:packageDebugResources FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.4849237Z > Task :test-app:parseDebugLocalResources FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.5856619Z > Task :test-app:createDebugCompatibleScreenManifests
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.5860195Z > Task :test-app:extractDeepLinksDebug FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.5861217Z > Task :test-app:processDebugMainManifest FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.5862163Z > Task :test-app:processDebugManifest FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.5863501Z > Task :test-app:processDebugManifestForPackage FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:50.5864681Z > Task :test-app:processDebugResources FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.2859612Z > Task :test-app:compileDebugJavaWithJavac
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3851976Z > Task :test-app:mergeDebugShaders
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3854705Z > Task :test-app:compileDebugShaders NO-SOURCE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3856405Z > Task :test-app:generateDebugAssets UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3857596Z > Task :test-app:mergeDebugAssets
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3858468Z > Task :test-app:compressDebugAssets FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3859261Z > Task :test-app:desugarDebugFileDependencies FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3859775Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3860091Z > Task :test-app:obfuscateClassesDebug
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3860698Z obfuscate: selected 4 of 9 classes
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3861392Z obfuscate: renamed 4 classes, 0 private methods, 4 private fields
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3862082Z obfuscate: encoded 7 string constants
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3863289Z obfuscate: 9 classes written to /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:53.3865028Z obfuscate: 7 string constants encoded; mapping: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/tmp/obfuscate/debug/mapping.txt
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.0884812Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.0928699Z > Task :test-app:dexBuilderDebug
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.0948287Z WARNING: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar: D8: Expected stack map table for method with non-linear control flow.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.0989640Z WARNING: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar: D8: Expected stack map table for method with non-linear control flow.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1024007Z WARNING: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar: D8: Expected stack map table for method with non-linear control flow.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1049230Z WARNING: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar: D8: Expected stack map table for method with non-linear control flow.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1074687Z WARNING: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar: D8: Expected stack map table for method with non-linear control flow.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1092159Z WARNING: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar: D8: Expected stack map table for method with non-linear control flow.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1119717Z WARNING: /home/runner/work/obfuscate-android/obfuscate-android/test-app/build/intermediates/classes/debug/PROJECT/obfuscateClassesDebug/classes.jar: D8: Expected stack map table for method with non-linear control flow.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1146190Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1210327Z > Task :test-app:processDebugJavaRes NO-SOURCE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1228713Z > Task :test-app:mergeDebugGlobalSynthetics
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1248395Z > Task :test-app:checkDebugDuplicateClasses
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1895120Z > Task :test-app:mergeDebugJniLibFolders
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1918813Z > Task :test-app:mergeExtDexDebug FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1951327Z > Task :test-app:mergeLibDexDebug FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1958474Z > Task :test-app:mergeDebugNativeLibs NO-SOURCE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1959127Z > Task :test-app:stripDebugDebugSymbols NO-SOURCE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.1959799Z > Task :test-app:mergeDebugJavaResource
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:54.2849554Z > Task :test-app:mergeProjectDexDebug
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.0878064Z > Task :test-app:validateSigningDebug
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.0878849Z > Task :test-app:writeDebugAppMetadata
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.0879346Z > Task :test-app:writeDebugSigningConfigVersions
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.1868893Z > Task :test-app:preDebugUnitTestBuild UP-TO-DATE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.1898676Z > Task :test-app:javaPreCompileDebugUnitTest FROM-CACHE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.1928592Z > Task :test-app:processDebugUnitTestJavaRes NO-SOURCE
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.1951222Z > Task :test-app:bundleDebugClassesToRuntimeJar
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:55.1978817Z > Task :test-app:bundleDebugClassesToCompileJar
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:56.2869293Z > Task :test-app:compileDebugUnitTestJavaWithJavac
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1848371Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1858728Z > Task :test-app:testDebugUnitTest
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1859390Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1864161Z com.example.obfuscate.test.LogicTest > stringsAreStable FAILED
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1869504Z     java.lang.NoClassDefFoundError at LogicTest.java:26
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1899426Z         Caused by: java.lang.ClassNotFoundException at LogicTest.java:26
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1900022Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1900528Z com.example.obfuscate.test.LogicTest > modelAndFormatterAreStable FAILED
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1901464Z     java.lang.NoClassDefFoundError at LogicTest.java:34
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1902274Z         Caused by: java.lang.ClassNotFoundException at LogicTest.java:34
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1902857Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1903324Z com.example.obfuscate.test.LogicTest > calculatorKeepsArithmeticResults FAILED
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1904179Z     java.lang.NoClassDefFoundError at LogicTest.java:17
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.1904900Z         Caused by: java.lang.ClassNotFoundException at LogicTest.java:17
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.3878299Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.3878372Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.3879363Z > Task :test-app:testDebugUnitTest FAILED
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.3908437Z > Task :test-app:packageDebug
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.3938276Z 3 tests completed, 3 failed
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.3939101Z > Task :test-app:createDebugApkListingFileRedirect
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.3940317Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797515204977.json
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4844075Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4844789Z FAILURE: Build failed with an exception.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4845194Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4845342Z * What went wrong:
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4845771Z Execution failed for task ':test-app:testDebugUnitTest'.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4846818Z > There were failing tests. See the report at: file:///home/runner/work/obfuscate-android/obfuscate-android/test-app/build/reports/tests/testDebugUnitTest/index.html
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4848099Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4848215Z * Try:
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4848499Z > Run with --scan to get full insights.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4848727Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4848836Z * Exception is:
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4849378Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':test-app:testDebugUnitTest'.
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4850435Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4851313Z 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:282)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4852296Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4853570Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4854819Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4855782Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4856621Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4857502Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4858518Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4859557Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4860368Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4861207Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4863058Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4864350Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4865241Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4866124Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4867096Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4868205Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4882048Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4883230Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4884345Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4885306Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4886367Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4887657Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4889855Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4891247Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4892873Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4894362Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4895637Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4896659Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4897922Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4898939Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4900619Z Caused by: org.gradle.api.internal.exceptions.MarkedVerificationException: There were failing tests. See the report at: file:///home/runner/work/obfuscate-android/obfuscate-android/test-app/build/reports/tests/testDebugUnitTest/index.html
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4902272Z 	at org.gradle.api.tasks.testing.AbstractTestTask.handleTestFailures(AbstractTestTask.java:691)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4903265Z 	at org.gradle.api.tasks.testing.AbstractTestTask.handleCollectedResults(AbstractTestTask.java:533)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4904030Z 	at org.gradle.api.tasks.testing.AbstractTestTask.executeTests(AbstractTestTask.java:528)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4904514Z 	at org.gradle.api.tasks.testing.Test.executeTests(Test.java:715)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4905004Z 	at com.android.build.gradle.tasks.factory.AndroidUnitTest.executeTests(AndroidUnitTest.java:170)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4905549Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4906101Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4906912Z 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4907464Z 	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4908529Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4909612Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4910673Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4911650Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:244)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4912679Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4913807Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4914977Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4916163Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4917337Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4918680Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4919840Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4921027Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:68)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4922145Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4923175Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4924602Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4925797Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4926756Z 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4927661Z 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4928649Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4929446Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4930600Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4932048Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4933376Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4934546Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4935744Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4936942Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4938215Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4939404Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4940436Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4941519Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4942492Z 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:41)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4943545Z 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:74)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4944486Z 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4945545Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4946768Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4948144Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4949363Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4950622Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4951916Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4953261Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:67)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4954681Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:45)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4955965Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4957115Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4958466Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4959598Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:145)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4960899Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:101)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4962008Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:101)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4962843Z 	at org.gradle.internal.Try$Success.map(Try.java:164)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4963640Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:85)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4964651Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:74)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4965435Z 	at org.gradle.internal.Either$Left.fold(Either.java:115)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4966159Z 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4967004Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4968151Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4969200Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4970298Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4971370Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:76)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4972166Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:54)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4972744Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:54)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4973579Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:36)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4974610Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4976125Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4977116Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4978233Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4979060Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4979816Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4980511Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4981092Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4981639Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:106)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4982142Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:55)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4982828Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4983690Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4984525Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4985287Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4985949Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4986716Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4987680Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4988649Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4989346Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4989965Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4990674Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4991336Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4991977Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4992660Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4993289Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4993876Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4994594Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4995738Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4997002Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4997935Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4998643Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4999175Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.4999662Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5000215Z 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:61)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5000987Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5002208Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5003485Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5004868Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5006215Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5007452Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5008769Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5009771Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5010438Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5011502Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5012455Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5014115Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5015418Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5016559Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5017909Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5019055Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5020158Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5021228Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5021927Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5022530Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5023652Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5025064Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5026556Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5028059Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5029329Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5031121Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5032430Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5033475Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5034513Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5035572Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5036154Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5036161Z 
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5036310Z BUILD FAILED in 15s
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.5036766Z 44 actionable tasks: 22 executed, 16 from cache, 6 up-to-date
+Android test app	Build APK and run JVM unit tests	2026-12-17T13:46:58.8864076Z ##[error]Process completed with exit code 1.
+Core + plugin tests	Run core and plugin tests (included build)	﻿2026-12-17T13:46:30.0560215Z ##[group]Run gradle verifyAll --stacktrace --no-daemon
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0560725Z [36;1mgradle verifyAll --stacktrace --no-daemon[0m
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0584984Z shell: /usr/bin/bash -e {0}
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0585296Z env:
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0585620Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0586079Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0586476Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0586779Z   GRADLE_USER_HOME: /home/runner/.gradle
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0587292Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0587606Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0588023Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0588450Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0588755Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.0589084Z ##[endgroup]
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:30.6260121Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:31.5233127Z Daemon will be stopped at the end of the build 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.2298156Z > Task :build-logic:obfuscate-plugin:pluginDescriptors
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.3258777Z > Task :build-logic:obfuscate-plugin:processResources
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.3271248Z > Task :build-logic:obfuscator-core:compileJava FROM-CACHE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.3272671Z > Task :build-logic:obfuscator-core:processResources NO-SOURCE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.3273191Z > Task :build-logic:obfuscator-core:classes UP-TO-DATE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.3273605Z > Task :build-logic:obfuscator-core:jar
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.3274041Z > Task :build-logic:obfuscate-plugin:compileJava FROM-CACHE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.3274478Z > Task :build-logic:obfuscate-plugin:classes
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:36.4229662Z > Task :build-logic:obfuscate-plugin:jar
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:37.6233590Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:37.6235055Z > Configure project :test-app
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:37.6235962Z obfuscate: registered transform for variant debug
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:37.6236602Z obfuscate: registered transform for variant release
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:38.4237778Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:38.4288891Z > Task :build-logic:obfuscate-plugin:compileTestJava FROM-CACHE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:38.4290851Z > Task :build-logic:obfuscate-plugin:pluginUnderTestMetadata
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:38.4317947Z > Task :build-logic:obfuscate-plugin:processTestResources NO-SOURCE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:38.4348014Z > Task :build-logic:obfuscate-plugin:testClasses UP-TO-DATE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:39.8259083Z > Task :build-logic:obfuscator-core:compileTestJava
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:39.8299142Z > Task :build-logic:obfuscator-core:processTestResources NO-SOURCE
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:39.8317853Z > Task :build-logic:obfuscator-core:testClasses
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8254194Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8278629Z > Task :build-logic:obfuscator-core:test
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8293808Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8339071Z ObfuscationEngineTest > renamesClassesAndUpdatesReferencesWhilePreservingBehaviour() FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8368231Z     org.opentest4j.AssertionFailedError at ObfuscationEngineTest.java:42
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8397318Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8418901Z ObfuscationEngineTest > arithmeticAndControlFlowKeepResultsIdentical() FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.8448029Z     java.lang.VerifyError at ObfuscationEngineTest.java:184
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.9247582Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.9290965Z ObfuscationEngineTest > includeAndExcludeFiltersAreBoundaryAware() FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:41.9322130Z     org.opentest4j.AssertionFailedError at ObfuscationEngineTest.java:115
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:42.1257604Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:42.1285458Z 8 tests completed, 3 failed
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:42.2237836Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:42.2258846Z > Task :build-logic:obfuscator-core:test FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.5228189Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.5272740Z > Task :build-logic:obfuscate-plugin:test
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.5297324Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.5328478Z ObfuscatePluginIntegrationTest > defaultsAreUsableWithoutExplicitConfiguration() FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.5358053Z     org.gradle.testkit.runner.UnexpectedBuildFailure at ObfuscatePluginIntegrationTest.java:45
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.7228120Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.7299209Z ObfuscatePluginIntegrationTest > missingAndroidPluginFailsWithActionableMessage() FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:46.7303819Z     org.opentest4j.AssertionFailedError at ObfuscatePluginIntegrationTest.java:59
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.0225490Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.0226291Z ObfuscatePluginIntegrationTest > pluginResolvesAndReportsResolvedConfiguration() FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.0227273Z     org.gradle.testkit.runner.UnexpectedBuildFailure at ObfuscatePluginIntegrationTest.java:32
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4225485Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4226631Z 3 tests completed, 3 failed
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4227297Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4227577Z FAILURE: Build completed with 2 failures.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4228012Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4228265Z 1: Task failed with an exception.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4228728Z -----------
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4229149Z * What went wrong:
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4229699Z Execution failed for task ':build-logic:obfuscator-core:test'.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4230845Z > There were failing tests. See the report at: file:///home/runner/work/obfuscate-android/obfuscate-android/build-logic/obfuscator-core/build/reports/tests/test/index.html
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4231723Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4231927Z * Try:
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4232341Z > Run with --scan to get full insights.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4233041Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4233299Z * Exception is:
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4234015Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':build-logic:obfuscator-core:test'.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4235255Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4236337Z 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:282)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4237530Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4238922Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4240345Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4241691Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4243017Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4244253Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4245438Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4246666Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4247439Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4247955Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4249012Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4249993Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4251195Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4252372Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4253423Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4254819Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4255944Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4257260Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4258402Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4259661Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4260792Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4261948Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4263311Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4264721Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4266025Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4267439Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4269195Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4270438Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4271678Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4272754Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4273829Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4275528Z Caused by: org.gradle.api.internal.exceptions.MarkedVerificationException: There were failing tests. See the report at: file:///home/runner/work/obfuscate-android/obfuscate-android/build-logic/obfuscator-core/build/reports/tests/test/index.html
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4277490Z 	at org.gradle.api.tasks.testing.AbstractTestTask.handleTestFailures(AbstractTestTask.java:691)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4278405Z 	at org.gradle.api.tasks.testing.AbstractTestTask.handleCollectedResults(AbstractTestTask.java:533)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4279097Z > Task :build-logic:obfuscate-plugin:test FAILED
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4279878Z 	at org.gradle.api.tasks.testing.AbstractTestTask.executeTests(AbstractTestTask.java:528)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4280738Z 	at org.gradle.api.tasks.testing.Test.executeTests(Test.java:715)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4281543Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4282520Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4283619Z 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4284567Z 	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4285509Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4286642Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4287931Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4289195Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:244)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4290341Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4291533Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4292769Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4293917Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4294871Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4296033Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4297286Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4298489Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:68)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4299612Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4301054Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4302224Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4303481Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4304437Z 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4305356Z 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4306210Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4307228Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4308430Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4309836Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4311098Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4312274Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4313482Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4314691Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4315918Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4317319Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4318363Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4319437Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797515193031.json
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4320565Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4321835Z 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:41)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4323031Z 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4324315Z 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4325384Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4327224Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4328495Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4329724Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4331138Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4332514Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4334073Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4335496Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:45)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4337238Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4338474Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4339745Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4340935Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:145)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4342425Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:101)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4343989Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:101)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4344995Z 	at org.gradle.internal.Try$Success.map(Try.java:164)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4345982Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:85)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4347332Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4348352Z 	at org.gradle.internal.Either$Left.fold(Either.java:115)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4349237Z 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4350317Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4351432Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4352701Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4353876Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4355037Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:76)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4356310Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:54)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4357762Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:54)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4358890Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4360806Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4362455Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4364145Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4365739Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4367622Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4368889Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4370201Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4371267Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4372245Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:106)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4373270Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4374507Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4376174Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4377893Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4379272Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4380554Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4381925Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4383600Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4384941Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4386205Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4387592Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4388875Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4390248Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4391441Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4392830Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4394119Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4395238Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4396496Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4398882Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4400998Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4402458Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4403630Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4404692Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4405769Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4406858Z 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:61)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4408729Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4410167Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4411643Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4413064Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4414691Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4416034Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4417438Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4418885Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4420261Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4426090Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4427817Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4429775Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4431169Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4432476Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4433777Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4435149Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4436424Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4437962Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4445695Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4447029Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4448285Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4449877Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4451387Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4452896Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4454265Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4455839Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4457383Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4458660Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4460120Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4461342Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4462029Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4462375Z ==============================================================================
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4462855Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4463172Z 2: Task failed with an exception.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4463785Z -----------
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4464300Z * What went wrong:
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4465044Z Execution failed for task ':build-logic:obfuscate-plugin:test'.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4466302Z > There were failing tests. See the report at: file:///home/runner/work/obfuscate-android/obfuscate-android/build-logic/obfuscate-plugin/build/reports/tests/test/index.html
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4467527Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4467814Z * Try:
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4468367Z > Run with --scan to get full insights.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4468856Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4469128Z * Exception is:
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4469979Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':build-logic:obfuscate-plugin:test'.
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4471329Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4472486Z 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:282)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4473654Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4474927Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4475948Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4477213Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4478596Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4481328Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4482380Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4483320Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4484374Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4485544Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4486473Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4487841Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4489110Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4490450Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4491696Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4493006Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4494251Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4514485Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4516550Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4517961Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4519286Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4520675Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4522284Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4523591Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4524983Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4548549Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4550197Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4551419Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4552568Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4554046Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4555099Z 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4556192Z 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4557239Z 	at java.base/java.lang.Thread.run(Thread.java:840)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4558801Z Caused by: org.gradle.api.internal.exceptions.MarkedVerificationException: There were failing tests. See the report at: file:///home/runner/work/obfuscate-android/obfuscate-android/build-logic/obfuscate-plugin/build/reports/tests/test/index.html
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4560518Z 	at org.gradle.api.tasks.testing.AbstractTestTask.handleTestFailures(AbstractTestTask.java:691)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4561668Z 	at org.gradle.api.tasks.testing.AbstractTestTask.handleCollectedResults(AbstractTestTask.java:533)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4563535Z 	at org.gradle.api.tasks.testing.AbstractTestTask.executeTests(AbstractTestTask.java:528)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4564505Z 	at org.gradle.api.tasks.testing.Test.executeTests(Test.java:715)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4565448Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4566503Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4567964Z 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4568957Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4569761Z 	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4570905Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4572155Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4573394Z 	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4574513Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:244)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4575664Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4598932Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4600748Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4602012Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4603275Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4604585Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4605835Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4607248Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:68)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4608464Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4609612Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4610926Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4612081Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4613157Z 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4614355Z 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4615267Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4616232Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4617601Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4619210Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4620569Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4621887Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4623078Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4624346Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4625534Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4626760Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4658623Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4659530Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4660552Z 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:41)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4661593Z 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4662679Z 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4663793Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4664961Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4666182Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4667739Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4669090Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4670384Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4671841Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4673241Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:45)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4674428Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4675511Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4676556Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4677963Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:145)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4679085Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:101)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4680105Z 	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4681027Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:101)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4682165Z 	at org.gradle.internal.Try$Success.map(Try.java:164)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4683101Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:85)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4684190Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4685100Z 	at org.gradle.internal.Either$Left.fold(Either.java:115)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4685893Z 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4686873Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4718099Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4719318Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4720561Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4721775Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:76)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4722885Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:54)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4723848Z 	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4724733Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:54)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4725839Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4727364Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4728975Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4730536Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4732134Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4733691Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4735171Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4736614Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4737790Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4739041Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:106)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4740319Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4741628Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4743241Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4744799Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4746226Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:61)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4772664Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4774427Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4775900Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4777917Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4779226Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4780423Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4781738Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4782911Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4784100Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4785272Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4786426Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4787614Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4788860Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4790091Z 	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4791173Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4792630Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4793848Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4794979Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4795961Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4812625Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4814094Z 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:61)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4815441Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4818002Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4819420Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4820900Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4822251Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4823558Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4824762Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4826090Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4827571Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4828808Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4830244Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:200)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4831937Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:195)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4833765Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4834966Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4836262Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4837804Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4839066Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4840281Z 	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4841574Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4842777Z 	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4843958Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4845439Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4846853Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4850482Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:80)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4851620Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4853119Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4854456Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:463)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4855774Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:380)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4879142Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4880656Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4881909Z 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4882895Z 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4883793Z 	at java.base/java.lang.Thread.run(Thread.java:840)
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4884152Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4884389Z ==============================================================================
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4884802Z 
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4885030Z BUILD FAILED in 17s
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.4885528Z 11 actionable tasks: 8 executed, 3 from cache
+Core + plugin tests	Run core and plugin tests (included build)	2026-12-17T13:46:47.8708436Z ##[error]Process completed with exit code 1.
