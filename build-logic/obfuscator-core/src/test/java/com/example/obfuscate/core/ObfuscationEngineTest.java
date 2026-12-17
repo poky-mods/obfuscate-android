@@ -1,6 +1,8 @@
 package com.example.obfuscate.core;
 
 import java.io.IOException;
+import java.io.PrintWriter;
+import java.io.StringWriter;
 import java.lang.reflect.Method;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
@@ -144,7 +146,9 @@ class ObfuscationEngineTest {
 
         ObfuscationResult result = new ObfuscationEngine(baseConfig()).obfuscate(input);
         for (Map.Entry<String, byte[]> entry : result.classes().entrySet()) {
-            String report = CheckClassAdapter.verify(new ClassReader(entry.getValue()), false);
+            StringWriter output = new StringWriter();
+            CheckClassAdapter.verify(new ClassReader(entry.getValue()), false, new PrintWriter(output));
+            String report = output.toString();
             assertTrue(report.isEmpty(), entry.getKey() + ": " + report);
         }
     }

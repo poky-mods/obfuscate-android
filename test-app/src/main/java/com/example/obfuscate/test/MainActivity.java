@@ -25,7 +25,7 @@ public class MainActivity extends Activity {
                 + "\n" + message.reveal()
                 + "\n" + message.choose(calculator.isEven(4))
                 + "\n" + user.display()
-                + "\n" + StatusFormatter.decorate(user.boosted());
+                + "\n" + StatusFormatter.decorate(String.valueOf(user.boosted()));
 
         TextView view = findViewById(R.id.status);
         view.setText(status);
