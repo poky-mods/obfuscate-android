@@ -39,12 +39,23 @@ dependencies {
 // Manifest-referenced classes must be excluded because renaming them would
 // also require rewriting the merged AndroidManifest.xml.
 obfuscate {
+    // Only the dedicated internal package is renamed in the APK. The classes
+    // exercised by JVM unit tests stay stable (excluded below) so that the
+    // test runtime can load them by their original names, while the internal
+    // demo still exercises renaming, flattening and string encoding.
     includedPackages.addAll(
         "com.example.obfuscate.test.core",
         "com.example.obfuscate.test.model",
-        "com.example.obfuscate.test.ui"
+        "com.example.obfuscate.test.ui",
+        "com.example.obfuscate.test.internal"
     )
-    excludedClasses.addAll("com.example.obfuscate.test.MainActivity")
+    excludedClasses.addAll(
+        "com.example.obfuscate.test.MainActivity",
+        "com.example.obfuscate.test.core.Calculator",
+        "com.example.obfuscate.test.core.SecretMessage",
+        "com.example.obfuscate.test.model.User",
+        "com.example.obfuscate.test.ui.StatusFormatter"
+    )
     seed.set(20240917L)
     renameClasses.set(true)
     flattenPackages.set(true)

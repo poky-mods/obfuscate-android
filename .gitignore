@@ -26,3 +26,4 @@ captures/
 .DS_Store
 .polydev/
 .base/
+ci-*.log

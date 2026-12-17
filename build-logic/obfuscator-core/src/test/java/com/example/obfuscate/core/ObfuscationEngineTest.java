@@ -35,13 +35,21 @@ class ObfuscationEngineTest {
 
         ObfuscationResult result = new ObfuscationEngine(baseConfig()).obfuscate(FixtureCompiler.compile(sources));
 
-        String renamed = result.classMappings().get("fixture/core/Calculator");
-        assertNotNull(renamed);
-        assertTrue(renamed.startsWith("o/"), renamed);
-        assertFalse(result.classes().containsKey("fixture/core/Calculator"));
-        assertTrue(result.classes().containsKey("fixture/app/Caller"));
-        assertEquals(12, invoke(result.classes(), "fixture.app.Caller", "run"));
-        assertEquals("secret-label", invoke(result.classes(), renamed.replace('/', '.'), "label"));
+        // Both classes are renamed and their internal references updated.
+        String calculatorRenamed = result.classMappings().get("fixture/core/Calculator");
+        String callerRenamed = result.classMappings().get("fixture/app/Caller");
+        assertNotNull(calculatorRenamed, "Calculator should have been renamed");
+        assertNotNull(callerRenamed, "Caller should have been renamed");
+        assertTrue(calculatorRenamed.startsWith("o/"), calculatorRenamed);
+        assertTrue(callerRenamed.startsWith("o/"), callerRenamed);
+        // Original names must no longer exist in the output map.
+        assertFalse(result.classes().containsKey("fixture/core/Calculator"),
+                "Original Calculator class must not be present after renaming");
+        assertFalse(result.classes().containsKey("fixture/app/Caller"),
+                "Original Caller class must not be present after renaming");
+        // Behaviour is preserved via the renamed classes.
+        assertEquals(12, invoke(result.classes(), callerRenamed.replace('/', '.'), "run"));
+        assertEquals("secret-label", invoke(result.classes(), calculatorRenamed.replace('/', '.'), "label"));
     }
 
     @Test
@@ -107,12 +115,14 @@ class ObfuscationEngineTest {
                 "fixture.keep.sub.Child", "package fixture.keep.sub; public class Child {}",
                 "fixture.other.Other", "package fixture.other; public class Other {}"));
 
-        ObfuscationConfig config = baseConfig()
+        ObfuscationConfig config = new ObfuscationConfig()
+                .seed(4242L)
+                .addIncludedPackages(List.of("fixture.keep"))
                 .addExcludedClasses(List.of("fixture.keep.Excluded"))
                 .addExcludedPackages(List.of("fixture.keep.sub"));
         Map<String, String> mappings = new ObfuscationEngine(config).obfuscate(input).classMappings();
 
-        assertEquals(1, mappings.size());
+        assertEquals(1, mappings.size(), "Only fixture.keep.Kept should be selected");
         assertTrue(mappings.containsKey("fixture/keep/Kept"));
     }
 

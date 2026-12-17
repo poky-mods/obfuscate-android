@@ -83,7 +83,16 @@ public final class ObfuscationEngine implements Opcodes {
             String original = entry.getKey();
             boolean target = targets.contains(original);
             ClassTransformState state = new ClassTransformState();
-            ClassWriter writer = new ClassWriter(ClassWriter.COMPUTE_MAXS);
+            // Recompute frames: the injected control-flow and arithmetic
+            // instructions change the bytecode around original stack-map frames.
+            // Avoid classloading while computing common supertypes so the
+            // transform stays deterministic and works on arbitrary class sets.
+            ClassWriter writer = new ClassWriter(ClassWriter.COMPUTE_MAXS | ClassWriter.COMPUTE_FRAMES) {
+                @Override
+                protected String getCommonSuperClass(String type1, String type2) {
+                    return "java/lang/Object";
+                }
+            };
             SyntheticMemberInjector injector = new SyntheticMemberInjector(writer, config, state, target);
             ObfuscatingClassVisitor obfuscating =
                     new ObfuscatingClassVisitor(injector, config, state, config.seed(), target);

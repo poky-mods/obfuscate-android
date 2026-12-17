@@ -30,6 +30,9 @@ dependencies {
 
     testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
     testImplementation(gradleTestKit())
+    // TestKit loads the plugin class at runtime; AGP types appear in its API
+    // signatures, so the API artifact must be present on the test runtime too.
+    testRuntimeOnly("com.android.tools.build:gradle-api:8.6.1")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 

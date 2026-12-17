@@ -23,10 +23,10 @@ class ObfuscatePluginIntegrationTest {
         write("build.gradle",
                 "plugins { id 'com.example.obfuscate' }\n"
                         + "obfuscate {\n"
-                        + "  includedPackages = ['fixture.core']\n"
-                        + "  excludedClasses = ['fixture.core.Skip']\n"
-                        + "  seed = 7L\n"
-                        + "  stringObfuscation = false\n"
+                        + "  includedPackages.set(['fixture.core'])\n"
+                        + "  excludedClasses.set(['fixture.core.Skip'])\n"
+                        + "  seed.set(7L)\n"
+                        + "  stringObfuscation.set(false)\n"
                         + "}\n");
 
         BuildResult result = runner("obfuscateConfigReport").build();
