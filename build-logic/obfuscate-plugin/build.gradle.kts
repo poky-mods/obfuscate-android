@@ -1,0 +1,42 @@
+plugins {
+    `java-gradle-plugin`
+}
+
+group = "com.example.obfuscate"
+version = "1.0.0"
+
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(17))
+    }
+}
+
+gradlePlugin {
+    plugins {
+        create("obfuscate") {
+            id = "com.example.obfuscate"
+            implementationClass = "com.example.obfuscate.gradle.ObfuscatePlugin"
+            displayName = "Compile-time bytecode obfuscation"
+            description = "Configurable class, identifier, control-flow and string obfuscation for Android builds."
+        }
+    }
+}
+
+dependencies {
+    implementation(project(":obfuscator-core"))
+    compileOnly(gradleApi())
+    // The API artifact is enough: we never depend on AGP implementation classes.
+    compileOnly("com.android.tools.build:gradle-api:8.7.3")
+
+    testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
+    testImplementation(gradleTestKit())
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+}
+
+tasks.withType<Test>().configureEach {
+    useJUnitPlatform()
+    testLogging {
+        events("failed", "skipped")
+        showStandardStreams = false
+    }
+}
