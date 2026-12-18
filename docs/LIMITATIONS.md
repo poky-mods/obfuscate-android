@@ -7,6 +7,12 @@
 - No Gradle wrapper JAR is committed (it would require downloading a binary). CI uses `gradle/actions/setup-gradle@v4` with Gradle 8.7; generate a wrapper locally with an existing Gradle installation if desired.
 - On-device runtime verification requires an emulator or device and is not part of CI. The APK is structurally verified (DEX present, literals absent) and the JVM tests verify behavior equivalence.
 
+## Gradle TestKit integration tests
+
+- The `ObfuscatePluginIntegrationTest` class runs Gradle TestKit checks on SDK-free projects without an Android SDK. These tests expect the plugin to resolve and provide DSL diagnostics without AGP.
+- Running the tests locally requires the `build-logic` included build to be on the project classpath and the plugin to be resolved via `pluginManagement { includeBuild("build-logic") }`. The TestKit test projects do not declare this, so they must be run in CI where `gradle/actions/setup-gradle@v4` resolves the included build.
+- The plugin’s `ObfuscateExtension` class uses a no-arg constructor for Gradle extension creation and for TestKit compatibility. AGP API types appear in the extension’s DSL properties; those references remain compile-only in the plugin module and do not pull AGP implementation classes.
+
 ## Transformation constraints
 
 - **Manifest, resources and reflection**: class renaming rewrites bytecode references only. Classes named in `AndroidManifest.xml`, resources, `Class.forName("...")`, JNI signatures or serialization configs must be listed in `excludedClasses`. The test app excludes `MainActivity` for this reason.
