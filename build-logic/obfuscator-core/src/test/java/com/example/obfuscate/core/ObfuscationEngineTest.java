@@ -187,13 +187,32 @@ class ObfuscationEngineTest {
 
     private static Object invoke(Map<String, byte[]> classes, String className, String methodName, Object... args)
             throws Exception {
-        Class<?>[] parameterTypes = Arrays.stream(args)
-                .map(arg -> arg instanceof Integer ? int.class : long.class)
-                .toArray(Class<?>[]::new);
         Class<?> type = new ByteArrayClassLoader(classes).loadClass(className);
-        Method method = type.getMethod(methodName, parameterTypes);
+        // Supports two styles:
+        // 1) invoke(..., value...) where primitive types are inferred.
+        // 2) invoke(..., paramType, value, paramType, value, ...) for explicit types.
+        Class<?>[] parameterTypes;
+        Object[] values;
+        if (args.length > 0 && args[0] instanceof Class<?>) {
+            parameterTypes = new Class<?>[args.length / 2];
+            values = new Object[args.length / 2];
+            for (int i = 0; i < parameterTypes.length; i++) {
+                parameterTypes[i] = (Class<?>) args[i * 2];
+                values[i] = args[i * 2 + 1];
+            }
+        } else {
+            parameterTypes = Arrays.stream(args)
+                    .map(arg -> arg instanceof Integer ? int.class
+                            : arg instanceof Long ? long.class
+                            : arg instanceof Boolean ? boolean.class
+                            : arg.getClass())
+                    .toArray(Class<?>[]::new);
+            values = args;
+        }
+        Method method = type.getDeclaredMethod(methodName, parameterTypes);
+        method.setAccessible(true);
         Object instance = java.lang.reflect.Modifier.isStatic(method.getModifiers())
                 ? null : type.getDeclaredConstructor().newInstance();
-        return method.invoke(instance, args);
+        return method.invoke(instance, values);
     }
 }

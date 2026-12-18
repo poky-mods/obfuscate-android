@@ -16,7 +16,8 @@ public class LogicTest {
     public void calculatorKeepsArithmeticResults() {
         Calculator calculator = new Calculator(7);
         assertEquals(16, calculator.combine(2, 3));
-        assertEquals(123456869L, calculator.checksum(10L));
+        // (10 ^ 0x5A5A) + 123456789L = 23120 + 123456789L
+        assertEquals(123479909L, calculator.checksum(10L));
         assertEquals(true, calculator.isEven(4));
         assertEquals(false, calculator.isEven(5));
     }

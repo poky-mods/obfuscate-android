@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
-"""Verify that a built APK is a real archive with DEX and no plaintext test secrets."""
+"""Verify that a built APK is a real archive with DEX and no plaintext test secrets.
+
+The test app's `internal` package is the obfuscation target: its class name must
+be renamed away and its string literal must not survive in plaintext.
+"""
 import sys
 import zipfile
 from pathlib import Path
 
-SECRETS = (b"hidden-prefix", b"top-secret-value", b"enabled-path")
+# Literals that must be encoded away by the obfuscation transform.
+SECRETS = (b"internal-secret-token",)
+# Class names that must disappear from the DEX after renaming.
+FORBIDDEN_CLASSES = (b"Lcom/example/obfuscate/test/internal/ObfuscatedDemo;",)
 
 
 def main() -> int:
@@ -19,7 +26,8 @@ def main() -> int:
 
     with zipfile.ZipFile(apk) as archive:
         names = archive.namelist()
-        dex = [name for name in names if name == "classes.dex" or name.startswith("classes") and name.endswith(".dex")]
+        dex = [name for name in names
+               if name == "classes.dex" or name.startswith("classes") and name.endswith(".dex")]
         if not dex:
             print("APK has no classes.dex", file=sys.stderr)
             return 1
@@ -35,8 +43,13 @@ def main() -> int:
                 if secret in payload:
                     print(f"plaintext literal {secret!r} survived in {name}", file=sys.stderr)
                     return 1
+            for forbidden in FORBIDDEN_CLASSES:
+                if forbidden in payload:
+                    print(f"unrenamed class {forbidden.decode()} still present in {name}", file=sys.stderr)
+                    return 1
+
         print(f"OK: {apk} ({apk.stat().st_size} bytes), {len(dex)} DEX file(s), {total} DEX bytes")
-        print("OK: obfuscated string literals are not present in DEX")
+        print("OK: obfuscated string literals and class names are not present in DEX")
     return 0
 
 

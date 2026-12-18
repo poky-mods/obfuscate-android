@@ -27,6 +27,11 @@ dependencies {
     compileOnly(gradleApi())
     // The API artifact is enough: we never depend on AGP implementation classes.
     compileOnly("com.android.tools.build:gradle-api:8.6.1")
+    // TestKit's plugin-under-test metadata is built from the runtime classpath,
+    // so include the API jar there without pulling AGP's transitive dependencies.
+    runtimeOnly("com.android.tools.build:gradle-api:8.6.1") {
+        isTransitive = false
+    }
 
     testImplementation("org.junit.jupiter:junit-jupiter:5.11.4")
     testImplementation(gradleTestKit())

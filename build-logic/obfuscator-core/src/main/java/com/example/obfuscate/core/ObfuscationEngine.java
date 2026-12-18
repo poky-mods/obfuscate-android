@@ -77,22 +77,33 @@ public final class ObfuscationEngine implements Opcodes {
             }
         };
 
+        Map<String, String> superClasses = new TreeMap<>();
+        superClasses.put("java/lang/Object", null);
+        for (Map.Entry<String, byte[]> entry : source.entrySet()) {
+            ClassReader reader = new ClassReader(entry.getValue());
+            String originalName = reader.getClassName();
+            String mappedName = classMap.getOrDefault(originalName, originalName);
+            String mappedSuper = classMap.getOrDefault(reader.getSuperName(), reader.getSuperName());
+            superClasses.put(originalName, mappedSuper);
+            superClasses.put(mappedName, mappedSuper);
+        }
+        superClasses.put("java/lang/String", "java/lang/Object");
+        superClasses.put("java/lang/Number", "java/lang/Object");
+        superClasses.put("java/lang/Integer", "java/lang/Number");
+        superClasses.put("java/lang/Long", "java/lang/Number");
+        superClasses.put("java/lang/Boolean", "java/lang/Object");
+
         Map<String, byte[]> output = new TreeMap<>();
         int encodedStrings = 0;
         for (Map.Entry<String, byte[]> entry : source.entrySet()) {
             String original = entry.getKey();
             boolean target = targets.contains(original);
             ClassTransformState state = new ClassTransformState();
-            // Recompute frames: the injected control-flow and arithmetic
-            // instructions change the bytecode around original stack-map frames.
-            // Avoid classloading while computing common supertypes so the
-            // transform stays deterministic and works on arbitrary class sets.
-            ClassWriter writer = new ClassWriter(ClassWriter.COMPUTE_MAXS | ClassWriter.COMPUTE_FRAMES) {
-                @Override
-                protected String getCommonSuperClass(String type1, String type2) {
-                    return "java/lang/Object";
-                }
-            };
+            // Recompute frames because injected control-flow and arithmetic
+            // instructions invalidate the original stack-map frames. Resolve
+            // common supertypes from the known class set instead of loading
+            // classes, so the transform stays deterministic and SDK-free.
+            ClassWriter writer = new FrameComputingClassWriter(superClasses);
             SyntheticMemberInjector injector = new SyntheticMemberInjector(writer, config, state, target);
             ObfuscatingClassVisitor obfuscating =
                     new ObfuscatingClassVisitor(injector, config, state, config.seed(), target);
@@ -175,6 +186,51 @@ public final class ObfuscationEngine implements Opcodes {
         private static boolean canRenameField(String name) {
             return !name.equals("serialVersionUID") && !name.equals("$VALUES")
                     && !name.startsWith("this$") && !name.startsWith("__obf$");
+        }
+    }
+
+    /**
+     * Computes frames without loading classes. It knows the superclasses of
+     * every class in the current transform set and falls back conservatively
+     * for external framework classes.
+     */
+    private static final class FrameComputingClassWriter extends ClassWriter {
+        private final Map<String, String> superClasses;
+
+        FrameComputingClassWriter(Map<String, String> superClasses) {
+            super(ClassWriter.COMPUTE_MAXS | ClassWriter.COMPUTE_FRAMES);
+            this.superClasses = superClasses;
+        }
+
+        @Override
+        protected String getCommonSuperClass(String type1, String type2) {
+            if (type1.equals(type2)) {
+                return type1;
+            }
+            if ("java/lang/Object".equals(type1) || "java/lang/Object".equals(type2)
+                    || isUnknown(type1) || isUnknown(type2)) {
+                return "java/lang/Object";
+            }
+            Set<String> ancestors = new HashSet<>();
+            String current = type1;
+            while (current != null && ancestors.add(current)) {
+                if (current.equals(type2)) {
+                    return type2;
+                }
+                current = superClasses.get(current);
+            }
+            current = type2;
+            while (current != null) {
+                if (ancestors.contains(current)) {
+                    return current;
+                }
+                current = superClasses.get(current);
+            }
+            return "java/lang/Object";
+        }
+
+        private boolean isUnknown(String type) {
+            return !superClasses.containsKey(type);
         }
     }
 }

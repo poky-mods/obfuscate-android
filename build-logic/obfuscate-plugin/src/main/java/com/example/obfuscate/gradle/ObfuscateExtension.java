@@ -4,9 +4,6 @@ import java.util.Collections;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import javax.inject.Inject;
-
-import org.gradle.api.model.ObjectFactory;
 import org.gradle.api.provider.ListProperty;
 import org.gradle.api.provider.Property;
 
@@ -41,8 +38,8 @@ public abstract class ObfuscateExtension {
 
     public abstract Property<Boolean> getVerbose();
 
-    @Inject
-    public ObfuscateExtension(ObjectFactory objects) {
+    // Public no-arg constructor for Gradle extension creation and TestKit compatibility.
+    public ObfuscateExtension() {
         getIncludedPackages().convention(Collections.emptyList());
         getExcludedPackages().convention(Collections.emptyList());
         getExcludedClasses().convention(Collections.emptyList());
@@ -78,9 +75,12 @@ public abstract class ObfuscateExtension {
 
     /** Human-readable summary used by the config-report task and diagnostics. */
     public String describe() {
-        return "includedPackages=" + format(getIncludedPackages().get())
-                + "\nexcludedPackages=" + format(getExcludedPackages().get())
-                + "\nexcludedClasses=" + format(getExcludedClasses().get())
+        return "includedPackages=" + format(getIncludedPackages().get().stream()
+                        .map(ObfuscationConfig::internal).collect(Collectors.toList()))
+                + "\nexcludedPackages=" + format(getExcludedPackages().get().stream()
+                        .map(ObfuscationConfig::internal).collect(Collectors.toList()))
+                + "\nexcludedClasses=" + format(getExcludedClasses().get().stream()
+                        .map(ObfuscationConfig::internal).collect(Collectors.toList()))
                 + "\nseed=" + getSeed().get()
                 + "\nrenameClasses=" + getRenameClasses().get()
                 + "\nflattenPackages=" + getFlattenPackages().get()

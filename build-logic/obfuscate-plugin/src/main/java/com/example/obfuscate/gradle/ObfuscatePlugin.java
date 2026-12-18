@@ -19,7 +19,7 @@ public final class ObfuscatePlugin implements Plugin<Project> {
     @Override
     public void apply(Project project) {
         ObfuscateExtension extension = project.getExtensions()
-                .create("obfuscate", ObfuscateExtension.class, project.getObjects());
+                .create("obfuscate", ObfuscateExtension.class);
 
         AtomicBoolean wired = new AtomicBoolean(false);
         Property<Boolean> androidDetected = project.getObjects().property(Boolean.class).convention(false);
