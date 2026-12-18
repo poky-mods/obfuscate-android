@@ -1,5 +1,7 @@
 package com.example.obfuscate.core;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Random;
 
 import org.objectweb.asm.ClassVisitor;
@@ -18,6 +20,8 @@ final class SyntheticMemberInjector extends ClassVisitor implements Opcodes {
     private final boolean target;
     private final Random random;
     private final String suffix;
+    private final List<ConstantField> constantFields = new ArrayList<>();
+    private boolean hasClinit;
 
     SyntheticMemberInjector(ClassVisitor delegate, ObfuscationConfig config,
                             ClassTransformState state, boolean target) {
@@ -41,6 +45,12 @@ final class SyntheticMemberInjector extends ClassVisitor implements Opcodes {
     @Override
     public FieldVisitor visitField(int access, String name, String descriptor,
                                    String signature, Object value) {
+        if (target && config.stringObfuscation() && (access & ACC_STATIC) != 0 && value instanceof String) {
+            constantFields.add(new ConstantField(name, descriptor, (String) value));
+            state.needsDecoder = true;
+            state.encodedStrings++;
+            return super.visitField(access, name, descriptor, signature, null);
+        }
         return super.visitField(access, name, descriptor, signature, value);
     }
 
@@ -48,7 +58,14 @@ final class SyntheticMemberInjector extends ClassVisitor implements Opcodes {
     public MethodVisitor visitMethod(int access, String name, String descriptor,
                                      String signature, String[] exceptions) {
         state.remember(name);
-        return super.visitMethod(access, name, descriptor, signature, exceptions);
+        MethodVisitor delegate = super.visitMethod(access, name, descriptor, signature, exceptions);
+        if ("<clinit>".equals(name)) {
+            hasClinit = true;
+            if (delegate != null && !constantFields.isEmpty()) {
+                return new ClinitConstantInitializer(delegate);
+            }
+        }
+        return delegate;
     }
 
     @Override
@@ -56,6 +73,9 @@ final class SyntheticMemberInjector extends ClassVisitor implements Opcodes {
         if (target) {
             if (state.needsDecoder) {
                 emitDecoder();
+            }
+            if (!constantFields.isEmpty() && !hasClinit) {
+                emitClinit();
             }
             if (config.junkCode()) {
                 emitJunk();
@@ -65,6 +85,52 @@ final class SyntheticMemberInjector extends ClassVisitor implements Opcodes {
             }
         }
         super.visitEnd();
+    }
+
+    private void emitConstantAssignments(MethodVisitor out) {
+        int key = StringEncoder.keyFor(config.seed());
+        for (ConstantField field : constantFields) {
+            StringEncoder.emitDecoded(out, field.value, key, state.ownerInternalName, state.decoderName);
+            out.visitFieldInsn(PUTSTATIC, state.ownerInternalName, field.name, field.descriptor);
+        }
+    }
+
+    private void emitClinit() {
+        MethodVisitor mv = super.visitMethod(ACC_STATIC, "<clinit>", "()V", null, null);
+        if (mv == null) {
+            return;
+        }
+        mv.visitCode();
+        emitConstantAssignments(mv);
+        mv.visitInsn(RETURN);
+        mv.visitMaxs(0, 0);
+        mv.visitEnd();
+    }
+
+    private final class ClinitConstantInitializer extends MethodVisitor {
+
+        ClinitConstantInitializer(MethodVisitor delegate) {
+            super(ASM9, delegate);
+        }
+
+        @Override
+        public void visitCode() {
+            super.visitCode();
+            emitConstantAssignments(mv);
+        }
+    }
+
+    private static final class ConstantField {
+
+        final String name;
+        final String descriptor;
+        final String value;
+
+        ConstantField(String name, String descriptor, String value) {
+            this.name = name;
+            this.descriptor = descriptor;
+            this.value = value;
+        }
     }
 
     /** Decodes the XOR/position encoded byte array back into a String at access time. */

@@ -3,6 +3,7 @@ package com.example.obfuscate.core;
 import java.io.IOException;
 import java.io.PrintWriter;
 import java.io.StringWriter;
+import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.nio.charset.StandardCharsets;
 import java.util.Arrays;
@@ -70,6 +71,34 @@ class ObfuscationEngineTest {
         Class<?> loaded = new ByteArrayClassLoader(result.classes()).loadClass("fixture.Strings");
         assertTrue(Arrays.stream(loaded.getDeclaredMethods())
                 .anyMatch(method -> method.getName().startsWith("__obf$d")));
+    }
+
+    @Test
+    void staticStringConstantsAreRemovedFromTheConstantPool() throws Exception {
+        String source = "package fixture; public class Secrets {"
+                + " private static final String TOKEN = \"static-secret-token\";"
+                + " private static final int SIZE = Integer.parseInt(\"7\");"
+                + " public String token() { return TOKEN + \"-suffix\"; }"
+                + " public int size() { return SIZE; } }";
+        ObfuscationConfig config = baseConfig()
+                .renameClasses(false).controlFlow(false).arithmetic(false)
+                .junkCode(false).bogusCode(false);
+
+        ObfuscationResult result = new ObfuscationEngine(config)
+                .obfuscate(FixtureCompiler.compile("fixture.Secrets", source));
+        byte[] bytes = result.classes().get("fixture/Secrets");
+        assertNotNull(bytes);
+        assertFalse(new String(bytes, StandardCharsets.ISO_8859_1).contains("static-secret-token"),
+                "static final String constant must not stay in the constant pool");
+        assertEquals("static-secret-token-suffix", invoke(result.classes(), "fixture.Secrets", "token"));
+        assertEquals(7, invoke(result.classes(), "fixture.Secrets", "size"));
+
+        Class<?> loaded = new ByteArrayClassLoader(result.classes()).loadClass("fixture.Secrets");
+        Field tokenField = Arrays.stream(loaded.getDeclaredFields())
+                .filter(field -> field.getType() == String.class)
+                .findFirst().orElseThrow();
+        tokenField.setAccessible(true);
+        assertEquals("static-secret-token", tokenField.get(null));
     }
 
     @Test

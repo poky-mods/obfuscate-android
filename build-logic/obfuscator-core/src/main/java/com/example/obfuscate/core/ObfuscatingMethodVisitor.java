@@ -1,6 +1,5 @@
 package com.example.obfuscate.core;
 
-import java.nio.charset.StandardCharsets;
 import java.util.Random;
 
 import org.objectweb.asm.Label;
@@ -23,7 +22,7 @@ final class ObfuscatingMethodVisitor extends MethodVisitor implements Opcodes {
         this.state = state;
         this.methodName = methodName;
         this.random = new Random(seed ^ Long.rotateLeft(methodName.hashCode(), 7));
-        this.stringKey = (int) (seed ^ 0x5A5AL) & 0xFF;
+        this.stringKey = StringEncoder.keyFor(seed);
     }
 
     @Override
@@ -85,11 +84,8 @@ final class ObfuscatingMethodVisitor extends MethodVisitor implements Opcodes {
             if (state.decoderName == null) {
                 throw new IllegalStateException("String decoder was not initialized for " + state.ownerInternalName);
             }
-            byte[] encoded = encode((String) value);
-            emitByteArray(encoded);
-            emitInt(stringKey);
-            mv.visitMethodInsn(INVOKESTATIC, state.ownerInternalName, state.decoderName,
-                    "([BI)Ljava/lang/String;", false);
+            StringEncoder.emitDecoded(mv, (String) value, stringKey,
+                    state.ownerInternalName, state.decoderName);
             state.needsDecoder = true;
             state.encodedStrings++;
             return;
@@ -103,26 +99,6 @@ final class ObfuscatingMethodVisitor extends MethodVisitor implements Opcodes {
             return;
         }
         super.visitLdcInsn(value);
-    }
-
-    private byte[] encode(String value) {
-        byte[] raw = value.getBytes(StandardCharsets.UTF_8);
-        byte[] encoded = new byte[raw.length];
-        for (int i = 0; i < raw.length; i++) {
-            encoded[i] = (byte) (raw[i] ^ stringKey ^ i);
-        }
-        return encoded;
-    }
-
-    private void emitByteArray(byte[] bytes) {
-        emitInt(bytes.length);
-        mv.visitIntInsn(NEWARRAY, T_BYTE);
-        for (int i = 0; i < bytes.length; i++) {
-            mv.visitInsn(DUP);
-            emitInt(i);
-            emitInt(bytes[i] & 0xFF);
-            mv.visitInsn(BASTORE);
-        }
     }
 
     private void emitObfuscatedInt(int value) {
